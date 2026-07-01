@@ -1,0 +1,26 @@
+# Node.js
+**/node_modules/
+
+# Build
+**/dist/
+**/build/
+
+# NestJS
+**/coverage/
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
